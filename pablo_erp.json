@@ -1,0 +1,35 @@
+{
+  "estoque": [
+    {
+      "id": 1,
+      "produto": "Notebook",
+      "quantidade": 10,
+      "local": "Depósito A"
+    },
+    {
+      "id": 2,
+      "produto": "Mouse",
+      "quantidade": 50,
+      "local": "Depósito B"
+    }
+  ],
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Notebook",
+      "preco": 3500,
+      "categoria": "Informática"
+    },
+    {
+      "id": 2,
+      "nome": "Mouse",
+      "preco": 80,
+      "categoria": "Acessórios"
+    }
+  ],
+  "relatorio": {
+    "totalProdutos": 2,
+    "totalEmEstoque": 60,
+    "valorTotalEstimado": 3580
+  }
+}
